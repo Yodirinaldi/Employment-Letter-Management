@@ -1,0 +1,6 @@
+{
+  "name": "Contract Tracker PKWT",
+  "description": "Aplikasi pengelolaan kontrak kerja karyawan (PKWT) dengan deteksi otomatis foto KTP menggunakan Gemini AI dan pengingat pembaruan otomatis 45 hari sebelum jatuh tempo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

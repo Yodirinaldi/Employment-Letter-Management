@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-kirkly: "Kirkly", "Plus Jakarta Sans", sans-serif;
+  --color-indigo-50: #e4f4f9;
+  --color-indigo-100: #c5e7f2;
+  --color-indigo-200: #93d2e7;
+  --color-indigo-300: #54b7d9;
+  --color-indigo-400: #2596be;
+  --color-indigo-450: #2596be;
+  --color-indigo-455: #2596be;
+  --color-indigo-500: #1c7fa1;
+  --color-indigo-505: #1c7fa1;
+  --color-indigo-555: #186b89;
+  --color-indigo-600: #166582;
+  --color-indigo-700: #13516a;
+  --color-indigo-800: #114458;
+  --color-indigo-900: #0f3747;
+  --color-indigo-950: #071f29;
+}
+
+@keyframes scan {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100%); }
+}
+
+.animate-scan {
+  animation: scan 2.5s ease-in-out infinite alternate;
+}
+
+body {
+  background-color: #0F0F11;
+  color: #E2E8F0;
+}
+
